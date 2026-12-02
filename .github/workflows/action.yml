@@ -1,19 +1,22 @@
 name: Test de mon action
 
-on:
-  push:
-    branches:
-      - mes_dates
+on: [push]
 
 jobs:
-  lister:
+  lister-et-lint:
     runs-on: ubuntu-latest
     steps:
-      - name: Lister les fichiers
-        run: ls
       - name: Récupérer le code du dépôt
         uses: actions/checkout@v4
 
       - name: Lister les fichiers
         run: ls -la
-      
+
+      - name: Installer PHP et phpcs
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          tools: phpcs
+
+      - name: Vérifier le code PHP (lint)
+        run: phpcs src/
