@@ -3,7 +3,7 @@ name: Test de mon action
 on:
   push:
     branches:
-      - mes-dates
+      - mes_dates
 
 jobs:
   lister:
