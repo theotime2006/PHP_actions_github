@@ -25,3 +25,5 @@ jobs:
 
       - name: Vérifier le code PHP (lint)
         run: phpcs src/
+
+        
