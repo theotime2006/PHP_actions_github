@@ -1,6 +1,11 @@
 name: Test de mon action
 
-on: [push]
+on:
+  push:
+  pull_request:
+    branches:
+      - master
+      - main
 
 jobs:
   lister-et-lint:
