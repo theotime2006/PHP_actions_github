@@ -11,3 +11,9 @@ jobs:
     steps:
       - name: Lister les fichiers
         run: ls
+      - name: Récupérer le code du dépôt
+        uses: actions/checkout@v4
+
+      - name: Lister les fichiers
+        run: ls -la
+      
