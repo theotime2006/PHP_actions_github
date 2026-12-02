@@ -1,22 +1,13 @@
-#name: Qualite Code Action # nom des actions
-#on: [push] # quand est ce que ca s'active ?
-#jobs: # tâche
-# lister-fichiers: # nom de la tâche
-#  runs-on: ubuntu-latest # ???
-#  steps:
-#   - name: Lister tout les fichier # nom de la tache
-#     run: ls # commande à exécuter
-
-name : Test de mon action
+name: Test de mon action
 
 on:
   push:
     branches:
-      - mesdates
+      - mes-dates
+
 jobs:
-  afficher-fichiers:
+  lister:
     runs-on: ubuntu-latest
     steps:
-      - name: Afficher les fichiers
+      - name: Lister les fichiers
         run: ls
-
